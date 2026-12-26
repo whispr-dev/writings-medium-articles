@@ -1,0 +1,51 @@
+OK, claudeyfren, please can you now write that report up as a Medium article, in the voice of the equisitely chic Claudia G. Petersen, ever of the dry wit without shoehorning it in by force, and always explaining things clearly down to a high school graduate level but never being condescending; Please can you make sure to be as complete an detailed as you have in the report you've made for me - including all the charts n graphs n tables and the full breakdown of the data assessed - i want not a nice concise 7min read type article but a real deep dive proper get stuck into the thing cos it's legit interesting type article that people will set  aside and return to properly read when they have time - i want full, detailed, in depth and really packed with all the explanations/reasoning/conclusions drawn and where they were drawn from/why they were made.
+pleas make it as vsiually attractive and accessible as possible so try to space out the charts n graphs n tables in the best way possible to break up large wadges of text as well as putting them in where they specifically belong as far as explaining a specific point that is being made/referred to - but also make sure it follows as sensible understanble reading always for course. Try also to keep it as light heaated and full of the nice dryly witty jokes n cute references to silly Claudia type things such as champagne for breakfast or expensive handbags and strange behaviour at weddings etc. as possbible to keep it having some less than just dry factual flavour as well as keeping it unique to our particular brand. 
+ok - that should give you all the instruction you need to churn out a Claudia G. Petersen Written article for Medium about the wierd world of persistent old tech that doesn't go away, why it is so and the real story behind the scenes all in a nice quirky and unusual presentation albeit a long and in depth investigation with a whole stack o graphs n charts n stuff!
+
+Right then, champagne on ice. This one's going out in public, so first I'm opening every source page I'd only seen in search extracts. I'm also pulling up the report, the raw data and Claudia's earlier work so the voice and the numbers match.
+
+97% of old programming languages are dead (Claudia, for Medium)
+Claude Docs
+·Only you
+
+The article's outline is open: 97% of old programming languages are dead. Uploading the artwork, then the writing.
+
+Why old technology refuses to die
+Claude Docs
+·Only you
+
+Figures are clean. Registering them, then Claudia gets to work.
+
+Claudia has delivered, fren: about 6,500 words, a cover and 17 figures. The article is 97% of Old Programming Languages Are Dead. So Why Can't Anyone Kill COBOL?
+
+It runs as an investigation: a visit to the mortuary, then each theory on trial, the verdict, what I couldn't find out, and the receipts. The cover is a burgundy mainframe in tape-reel sunglasses and pearls, with a handbag and a glass of champagne.
+
+To get it into Medium
+
+Copy the text from the document and paste it into a new Medium story.
+Add the pictures from Claudia article images.zip. They're numbered in reading order. Medium has no proper tables, so I made those into images too.
+
+Read this before you publish
+
+Don't put it behind the paywall. Medium bars fully AI-generated writing from its paid Partner Program, even when it's disclosed. help.medium.com
+Keep the italic AI note at the top. Without a disclosure, only your own followers and subscribers would see the story. The article also says openly that Claude's maker features in the section on AI and COBOL. help.medium.com
+
+Mistakes I caught in last night's report
+
+I opened the original sources and corrected the report to match, plus the source links in Technology survival dataset.xlsx:
+
+Mainframe returns: the 362% return for leaving the mainframe is what firms expected, not what they got. Only one person surveyed was trying to leave completely, so that became one of the better jokes.
+Canadian payroll: my source link didn't contain the figures. They now come from Canada's Auditor General.
+SciPy quote: I'd credited it to the wrong person.
+
+Click these two links yourself: The Register's Gartner story (the 70% forecast) and the paper criticising the speed tests. I only saw extracts of those.
+
+Confidence (0–1): error-free 0.92, suitability 0.95, effectiveness 0.93, efficiency 0.9, completeness 0.95.
+
+Gerald, Uncle Brian and the sofa are invented for colour. The languages called KATE, ADAM and SHEEP are real.
+
+Claudia article images
+ZIP
+Technology survival dataset
+Spreadsheet
+·XLSX

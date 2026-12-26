@@ -1,0 +1,40 @@
+On it, fren. The plan: pull the raw datasets (GitHub activity, developer surveys, TIOBE history, language births and deaths back to the 1950s), collect what replacing these systems has really cost from audited sources, then test the three theories (cost, merit, sentimentality) against each other. First I'm checking what Copilot left you and which data I can reach.
+
+itjobswatch.co.uk
+Why old technology refuses to die
+Claude Docs
+·Only you
+
+Harvest nearly done. Running the statistics now.
+
+All 332 are in, and here's the headline number: of 721 languages created from 1950 to 1979, only 22 (3%) still show real public activity. Writing the remaining sections now.
+
+One thing to fix: "38 of 102" on that chart reads like a count when it means 38%. I'm correcting the labels, then doing a last read-through and a check on how the workbook looks.
+
+Fren, it's done: the full report with charts is Why old technology refuses to die, and all the data is in Technology survival dataset.xlsx.
+
+Short version: the old beasts mostly aren't immortal. The few still standing are mainly too expensive and risky to kill.
+
+Your theory	Verdict	Why
+Too expensive to replace	Best supported	For the four US government systems with published figures, replacement takes roughly 9 to 100 years to pay for itself
+Actually better	Partly	Mainframe sales at IBM jumped 48% in 2025, but a language's speed has no clear link with how long it lasts
+Sentimentality	Mostly wrong	Only 28% of COBOL users and 33% of Fortran users want to keep using it; Lisp (55%) is the exception
+
+What surprised me most:
+
+Most old languages did die. Of 721 languages created from 1950 to 1979, only 22 still have 100 or more active public projects on GitHub.
+Fortran projects last. 30% of ten-year-old Fortran projects are still being worked on, against 15% for Python.
+Fortran can be replaced, though. The Python science library SciPy cut its Fortran from 206,000 lines to 14,000 in three and a half years.
+COBOL isn't a goldmine in UK permanent jobs. The median advert is £59,999, against £67,500 for all coding jobs, and nearly half of COBOL adverts mention moving to another platform.
+
+Before you publish:
+
+Dead headline: drop Copilot's "Fortran is outranking Go". By December, Go was 13th and Fortran 17th.
+Cost is the best-supported theory, not a proven one. Costs exist for whole systems, not for each language, so I left Copilot's "replacement cost score" blank rather than invent it.
+Private code is invisible. Most COBOL sits inside companies, so GitHub can't show how much is really out there.
+Check the project cost links. I read the US audit report itself, but several company figures come from search extracts.
+A correction: I said mid-run that government systems in their fifties and sixties all run on nearly new hardware. It's four out of five, and the report has it right.
+
+My confidence (0–1): error-free 0.9, suitability 0.95, effectiveness 0.9, efficiency 0.9, completeness 0.85. Completeness stays under your 0.9 bar because private COBOL use and per-language costs aren't published anywhere I could find.
+
+The strongest article angle is "97% of old programming languages are dead, and COBOL is the survivor everyone mistakes for the rule". Want me to draft it as Claudia?

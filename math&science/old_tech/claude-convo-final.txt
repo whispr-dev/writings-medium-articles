@@ -1,0 +1,41 @@
+Mr Claude, i need the tags to use for the article - 5 of em total each best chosen to get the max number of hits from portential reader searching via their particular algorithm, so needs to be as broad as possible yet completely on form as far as actually applicable and relevant to psople who find it.
+
+also, the folder of images [1] contaijs 17 images, the other folder contains like 9 and then the .pdfs/.docxs have a whole loada exta images in them that aren't mentioned in the .mds so i didn't know to put those i mages in cos ypu dint say in the .md to do so or gave me the alt txt/catptions and then i sa the folders and they have even images that aren't in the .pdfs or the .docx`s so now i'm all akew and panicing and i dunno if i done it right or what i should do and you've fucked me up all many ways...
+
+Breathe, fren, you've not broken anything. I'm checking the live document, the zip and the current tag numbers, so what I tell you is exact.
+
+Found the culprit: exporting the document as .md strips out all 18 images. There's also a placement file in my workspace that I haven't sent you, so I'm checking that against the live document.
+
+That one's on me, fren, not you. When you export the document as .md, it strips out all 18 pictures and leaves only a line of text for each. I should have warned you.
+
+You need two files. Ignore every other folder, .pdf, .docx and .md.
+
+Claudia article images.zip: 18 pictures, which are the cover (00) plus figures 01 to 17. If you only count 17, check that 00-cover.png is there.
+Claudia article with image placements.md: the new file I've just sent. It's the full article, with each picture's file name, caption and alt text marked exactly where it goes.
+
+I can't see your 9-image folder, so I don't know what's in it. The article doesn't need anything from it.
+
+To check what you've already done
+
+Open the new .md next to your Medium draft.
+Search the .md for PUT IMAGE HERE. There are 18, in number order.
+At each one, check that the same picture is in the same spot in Medium. Every chart has its figure number printed at the top.
+If a picture is missing, click the empty line there, press the +, and add that file.
+Type the caption in the box under the picture. For the alt text, click the picture and press Alt text.
+Delete any picture that isn't one of the 18, and any leftover line starting Image: or PUT IMAGE HERE.
+
+If it's already published, you can still edit it, so nothing is lost.
+
+Your 5 tags
+
+Technology: the biggest tag on Medium, with about 8.4 million followers when counted in February 2024 medium
+Programming: second in another ranking, at 5.3 million readmedium
+Data Science: 4.1 million in that same list, and it fits because the piece is built on original data readmedium
+Software Development: 1.9 million, and the closest match to the actual subject readmedium
+History: brings in curious readers who don't code
+
+Those counts are a couple of years old, so trust the order more than the exact numbers. I left out COBOL because it's a perfect fit but likely a tiny audience, and it's already in your title.
+
+If anything still doesn't match, tell me the figure number and I'll sort it with you.
+
+Claudia article with image placements
